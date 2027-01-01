@@ -1,4 +1,3 @@
-```markdown
 <div align="center">
 
 # 👋 Hi, I'm Badal Kamli
@@ -235,4 +234,3 @@ Built with AI-assisted development using **Antigravity and OpenAI Codex**, along
 ### 💻 Build. Ship. Learn. Repeat.
 
 </div>
-```
